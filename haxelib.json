@@ -1,0 +1,19 @@
+{
+  "name": "haxescope",
+  "url": "https://github.com/RickBacker2009/HaxeScope",
+  "license": "MIT",
+  "tags": [
+    "haxe",
+    "profiling",
+    "memory",
+    "debugging",
+    "performance"
+  ],
+  "description": "A lightweight, framework-independent runtime memory and resource profiling library for Haxe.",
+  "version": "0.1.0",
+  "classPath": "source",
+  "releasenote": "Initial development release.",
+  "contributors": [
+    "RickBacker2009"
+  ]
+}

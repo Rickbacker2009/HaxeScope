@@ -1,0 +1,13 @@
+# Haxe / hxcpp build output
+build-*/
+export/
+*.n
+*.hl
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
